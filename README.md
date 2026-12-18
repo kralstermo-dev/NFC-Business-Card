@@ -17,7 +17,8 @@ My total Price Came Out To $88.93
 * $59.13 for **Standard PCBA Price*
 * $49.63 for **Assembly**
 
-IMAGE
+<img width="1418" height="816" alt="Screenshot 2026-12-18 025000" src="https://github.com/user-attachments/assets/2275183a-7566-4b36-aa1a-f837d4e38ac5" />
+
 
 ## Screenshots
 
