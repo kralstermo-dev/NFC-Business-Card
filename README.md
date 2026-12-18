@@ -11,6 +11,14 @@ The File Is [here](https://github.com/kralstermo-dev/NFC-Business-Card/blob/main
 | R1 | 0603 | 1 | 47 |
 | U1 | NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm | 1 | NT3H2111W0FHKH | C710403 |
 
+### Total Price
+My total Price Came Out To $88.93
+* $29.80 for **PCB Price**
+* $59.13 for **Standard PCBA Price*
+* $49.63 for **Assembly**
+
+IMAGE
+
 ## Screenshots
 
 ### Part Layout
@@ -27,3 +35,4 @@ The File Is [here](https://github.com/kralstermo-dev/NFC-Business-Card/blob/main
 
 ### Back
 <img width="658" height="455" alt="Screenshot 2026-12-18 021130" src="https://github.com/user-attachments/assets/2f41864d-e967-4e9c-a234-ae74804fdd81" />
+
